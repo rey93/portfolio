@@ -11,45 +11,65 @@ import MailIcon from "../components/icons/MailIcon.astro";
 import Briefcase from "../components/icons/Briefcase.astro";
 import Projects from "../components/Projects.astro";
 import { Image } from "astro:assets";
+import fotoReinaldo from "../assets/reinaldo.png";
+
+const HABILIDADES = [
+  "HTML5",
+  "CSS3",
+  "JavaScript",
+  "React",
+  "React Router",
+  "Astro",
+  "Tailwind CSS",
+  "Sass",
+  "Bootstrap",
+  "Axios",
+  "APIs REST",
+  "localStorage",
+  "Git y GitHub",
+  "Diseño responsive",
+  "Photoshop",
+  "Illustrator",
+];
 ---
 
 <Layout
-  title="Portfolio de ReinaldoPR - Desarrollador y Programador web"
-  description="Contrata a ReinaldoPR para crear tu aplicación web."
+  title="Reinaldo Peña Rios — Desarrollador frontend junior y diseñador gráfico"
+  description="Portfolio de Reinaldo Peña Rios, desarrollador frontend junior en Málaga: JavaScript, React, Astro y Tailwind CSS, con base de diseño gráfico."
 >
   <main class="p-5 flex flex-col">
-    <section class="w-full mx-auto lg:w-[740px] py-10 pb-6 lg:pb-16">
+    <section id="top" class="w-full mx-auto lg:w-[740px] py-10 pb-6 lg:pb-16">
       <Image
-        src="https://media.licdn.com/dms/image/v2/D4E03AQFBJTeFHIufEw/profile-displayphoto-shrink_200_200/B4EZa_LDa2HwAY-/0/1746964079936?e=1766016000&v=beta&t=DTOMWYLggsGuV26jDH0q11PErBb4nyfSXdqH5zqT0J0"
+        src={fotoReinaldo}
         width="200"
         height="200"
-        class="w-13 h-13 p-1 rounded-full ring-2 ring-gray-300 dark:ring-gray-500"
-        alt="ReinaldoPR"
+        class="w-20 h-20 p-1 rounded-full ring-2 ring-gray-300 dark:ring-gray-500 object-cover"
+        alt="Foto de Reinaldo Peña Rios"
         loading="eager"
       />
 
       <h1
         class="text-white text-2xl md:text-5xl lg:text-4xl font-bold flex
-                    flex-row gap-x-4 mb-3"
+                    flex-row flex-wrap gap-x-4 gap-y-2 mb-3"
       >
         Hola, soy Reinaldo Peña Rios
         <a
           href="https://www.linkedin.com/in/reinaldopr/"
           class="flex justify-center items-center cursor-pointer"
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
         >
           <Badge>Disponible para trabajar</Badge>
         </a>
       </h1>
       <h2 class="text-xl lg:text-2xl text-wrap max-w-[1120px]">
-        +3 años de experiencia. <span class="text-amber-300"
-          >Desarrolador Web en React</span
-        >. De Malaga, España. Especializado en crear <span
-          class="text-amber-300">aplicaciones</span
-        > únicas y adaptables a todos los dispositivos.
+        <span class="text-amber-300">Desarrollador frontend junior</span> y
+        diseñador gráfico, de Málaga, España. Construyo interfaces responsive
+        con <span class="text-amber-300">JavaScript, React, Astro y Tailwind CSS</span>:
+        aplicaciones con CRUD, búsqueda, formularios validados y consumo de
+        APIs.
       </h2>
-      <nav class="flex gap-4 pt-4 flex-wrap">
+      <nav class="flex gap-4 pt-4 flex-wrap" aria-label="Enlaces de contacto">
         <SocialPill href="https://www.linkedin.com/in/reinaldopr/">
           <LinkedInIcon class="w-5 md:h-6" />
           LinkedIn
@@ -62,21 +82,68 @@ import { Image } from "astro:assets";
           <MailIcon class="w-5 lg:h-6" />
           reinaldop.rios93@gmail.com
         </SocialPill>
+        <SocialPill href="/curriculum-reinaldo-pena-rios.pdf">
+          Descargar CV (PDF)
+        </SocialPill>
       </nav>
     </section>
+
+    <section id="habilidades" class="w-full lg:w-[740px] mx-auto py-10 pb-16">
+      <h2 class="text-2xl font-semibold mb-4 flex gap-x-2 items-center">
+        <CodeIcon class="w-7 h-6" />
+        Habilidades
+      </h2>
+      <ul class="flex flex-wrap gap-2">
+        {
+          HABILIDADES.map((habilidad) => (
+            <li class="rounded-full border border-white/20 bg-white/5 px-3 py-1 text-sm text-gray-100">
+              {habilidad}
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mt-4 text-gray-300 text-pretty">
+        Licenciado en Educación Informática (Universidad Martha Abreu de Las
+        Villas, Cuba, 2019-2024). Español nativo e inglés B2.
+      </p>
+    </section>
+
     <section id="experiencia" class="w-full lg:w-[740px] mx-auto py-10 pb-16">
       <h2 class="text-2xl font-semibold mb-4 flex gap-x-2 items-center">
         <Briefcase class="w-7 h-6" />
-        Experiencia Laboral
+        Experiencia
       </h2>
       <Experiencia />
     </section>
-    <section id="proyectos" class="w-full lg:w-full mx-auto py-10 pb-16 px-10">
+
+    <section id="proyectos" class="w-full lg:w-[1120px] mx-auto py-10 pb-16">
       <h2 class="text-2xl font-semibold mb-4 flex gap-x-2 items-center">
         <CodeIcon class="w-7 h-6" />
-        Proyectos
+        Proyectos personales
       </h2>
       <Projects />
+    </section>
+
+    <section id="contacto" class="w-full lg:w-[740px] mx-auto py-10 pb-16">
+      <h2 class="text-2xl font-semibold mb-4">Contacto</h2>
+      <p class="text-gray-300 text-pretty mb-4">
+        Busco oportunidades como desarrollador frontend junior o maquetador web
+        en Málaga o en remoto. Escríbeme y te respondo.
+      </p>
+      <nav class="flex gap-4 flex-wrap" aria-label="Contacto">
+        <SocialPill href="mailto:reinaldop.rios93@gmail.com">
+          <MailIcon class="w-5 lg:h-6" />
+          reinaldop.rios93@gmail.com
+        </SocialPill>
+        <SocialPill href="https://www.linkedin.com/in/reinaldopr/">
+          <LinkedInIcon class="w-5 md:h-6" />
+          LinkedIn
+        </SocialPill>
+        <SocialPill href="https://github.com/rey93">
+          <GitHubIcon class="w-5 lg:h-6" />
+          GitHub
+        </SocialPill>
+      </nav>
     </section>
   </main>
 </Layout>

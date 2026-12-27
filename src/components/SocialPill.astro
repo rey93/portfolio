@@ -1,12 +1,18 @@
+---
+const { href, ...rest } = Astro.props;
+const isExternal = typeof href === "string" && href.startsWith("http");
+---
+
 <a
- class="rounded-full border-1 flex justify-center items-center
-        gap-x-1 py-1 px-1 md:py-2 lg:px-6
-        text-sm lg:text-base
+  class="rounded-full border border-white/40 flex justify-center items-center
+        gap-x-1 py-1 px-3 md:py-2 lg:px-6
+        text-sm lg:text-base text-white
         transition
         hover:scale-95 hover:bg-white/10"
-        {...Astro.props}
-        target="_blank" 
-        rel="noopener noreferrer"     
+  href={href}
+  {...rest}
+  target={isExternal ? "_blank" : undefined}
+  rel={isExternal ? "noopener noreferrer" : undefined}
 >
-<slot />
+  <slot />
 </a>

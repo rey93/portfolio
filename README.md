@@ -1,4 +1,24 @@
-Mi portfolio personal.
+# Portfolio de Reinaldo Peña Rios
 
+Desarrollador frontend junior y diseñador gráfico, en Málaga, España.
+JavaScript · React · Astro · Tailwind CSS.
 
-![Screenshot 2025-02-27 at 23-59-02 Portfolio de ReinaldoPR - Desarrollador y Programador web](https://github.com/user-attachments/assets/ea5411f6-b0fb-4493-b5e3-6aaf17584245)
+- Web: https://reinaldopr.vercel.app/
+- GitHub: https://github.com/rey93
+- LinkedIn: https://www.linkedin.com/in/reinaldopr/
+
+## Desarrollo
+
+```sh
+npm install
+npm run dev
+```
+
+## Producción
+
+```sh
+npm run build
+npm run preview
+```
+
+El sitio se despliega en Netlify desde la rama `main`.

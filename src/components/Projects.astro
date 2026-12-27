@@ -1,158 +1,112 @@
 ---
-import ShareIcon from "./icons/ShareIcon.astro";
-import ReactIcon from "./icons/ReactIcon.astro";
-import HtmlIcon from "./icons/HtmlIcon.astro";
-import CssIcon from "./icons/CssIcon.astro";
-import AstroIcon from "./icons/AstroIcon.astro";
-import TailwindIcon from "./icons/TailwindIcon.astro";
-import Illustrator from "./icons/Illustrator.astro";
-import Photoshop from "./icons/Photoshop.astro";
-import proyect1 from "../assets/UbicaTodo.webp";
-import proyect2 from "../assets/Logos.webp";
-import proyect3 from "../assets/webrestaurant.webp";
-import proyect4 from "../assets/lavamatt.png";
-import proyect5 from "../assets/notasapp.webp";
 import { Image } from "astro:assets";
-
-const TAGS = {
-  REACT: {
-    name: "ReactJS",
-    class: "bg-blue-500",
-    icon: ReactIcon,
-  },
-  HTML: {
-    name: "HTML5",
-    class: "bg-red-500",
-    icon: HtmlIcon,
-  },
-  CSS: {
-    name: "CSS3",
-    class: "bg-green-500",
-    icon: CssIcon,
-  },
-  ILLU: {
-    name: "Illustrator",
-    class: "bg-green-500",
-    icon: Illustrator,
-  },
-  PhotoShop: {
-    name: "Photoshop",
-    class: "bg-green-500",
-    icon: Photoshop,
-  },
-  Astro: {
-    name: "Astro",
-    class: "bg-green-500",
-    icon: AstroIcon,
-  },
-  TailwindIcon: {
-    name: "TailwindCSS",
-    class: "bg-green-500",
-    icon: TailwindIcon,
-  },
-};
+import lavamatt from "../assets/lavamatt.png";
+import ubicatodo from "../assets/UbicaTodo.webp";
+import restaurante from "../assets/webrestaurant.webp";
+import notas from "../assets/notasapp.webp";
+import logos from "../assets/Logos.webp";
 
 const PROJECTS = [
   {
-    title: "UbicaTodo",
+    title: "Lavamatt — Lavandería industrial",
     description:
-      "UbicaTodo es una aplicación web desarrollada en React que te ayuda a mantener tu hogar organizado. Con UbicaTodo, puedes registrar y ubicar fácilmente tus pertenencias, sabiendo siempre dónde se encuentran. Ideal para optimizar el espacio y ahorrar tiempo buscando objetos, esta app es tu aliada perfecta para el orden en casa. ¡Simplifica tu vida con UbicaTodo!",
-    image: proyect1,
-    url: "https://rey93.github.io/ubicatodo/",
-    github: "#",
-    tags: [TAGS.REACT, TAGS.HTML, TAGS.CSS],
-    width: 960,
-    height: 540,
+      "Web multipágina de servicios con Astro, React y Tailwind CSS. Incluye formulario de contacto en React con validación por campo, estados de error y de envío, y envío real a Formspree. Proyecto personal.",
+    image: lavamatt,
+    alt: "Captura de la web de Lavamatt",
+    url: "https://lavamatt.vercel.app/",
+    github: "https://github.com/rey93/Lavamatt",
+    tags: ["Astro", "React", "Tailwind CSS", "Formspree"],
   },
   {
-    title: "Logos",
+    title: "UbicaTodo",
     description:
-      "Logos dedicados a la creación de identidades visuales únicas y memorables. A través de un proceso creativo, diseñe logotipos que capturan la esencia y los valores de cada cliente, asegurando que su marca se destaque en el mercado. Desde conceptos iniciales hasta el diseño final.",
-    image: proyect2,
-    url: "https://www.domestika.org/es/reinaldorios93/portfolio",
-    github: "#",
-    tags: [TAGS.ILLU, TAGS.PhotoShop],
-    width: 960,
-    height: 540,
+      "Aplicación React para registrar y ubicar pertenencias en casa: crear, editar y borrar elementos, búsqueda, departamentos, modales, React Router y persistencia con localStorage.",
+    image: ubicatodo,
+    alt: "Captura de la aplicación UbicaTodo",
+    url: "https://rey93.github.io/ubicatodo/",
+    github: "https://github.com/rey93/ubicatodo",
+    tags: ["React", "React Router", "JavaScript", "Sass", "localStorage"],
   },
   {
     title: "Cuban Restaurant Web",
     description:
-      "Web de un restaurante cubano desarrollado con Astro y TailwindCSS. Este proyecto es una web de un restaurante cubano ficticio que muestra el menú y la información de contacto. La web es responsive y se adapta a todos los dispositivos.",
-    image: proyect3,
+      "Web responsive de un restaurante ficticio con Astro y Tailwind CSS: componentes reutilizables, menú, testimonios e información de contacto.",
+    image: restaurante,
+    alt: "Captura de la web del restaurante cubano",
     url: "https://comeaquicuba.netlify.app/",
-    github: "#",
-    tags: [TAGS.Astro, TAGS.TailwindIcon, TAGS.HTML, TAGS.CSS],
-    width: 960,
-    height: 540,
+    github: "https://github.com/rey93/foodcompanycuba",
+    tags: ["Astro", "Tailwind CSS", "HTML5", "CSS3"],
   },
   {
-    title: "Lavamatt Lavanderia Industrial",
+    title: "Aplicación de Notas",
     description:
-      "Web de una lavandria industrial en Malaga, España desarrollado con Astro y TailwindCSS y React. Este proyecto es una web de una lavandria industrial ficticio que muestra sus servicios y la información de contacto.",
-    image: proyect4,
-    url: "https://lavamatt.vercel.app/",
-    github: "#",
-    tags: [TAGS.Astro, TAGS.REACT, TAGS.TailwindIcon, TAGS.HTML, TAGS.CSS],
-    width: 960,
-    height: 540,
-  },
-  {
-    title: "Aplicacion de Notas",
-    description:
-      "Aplicacion web de notas simple desarrollada con React que te posibilita guardar cualquier texto de manera rápida y tenerlo a mano.",
-    image: proyect5,
+      "Aplicación de notas en React con crear, editar, borrar y buscar notas, guardadas en el navegador con localStorage.",
+    image: notas,
+    alt: "Captura de la aplicación de notas",
     url: "https://rey93.github.io/Simple-Note-Web-App/",
-    github: "#",
-    tags: [TAGS.REACT, TAGS.HTML, TAGS.CSS],
-    width: 960,
-    height: 540,
+    github: "https://github.com/rey93/Simple-Note-Web-App",
+    tags: ["React", "JavaScript", "Sass", "localStorage"],
+  },
+  {
+    title: "Logos e identidades visuales",
+    description:
+      "Selección de logotipos e identidades visuales diseñados con Illustrator y Photoshop durante mi etapa como diseñador gráfico en Cuba.",
+    image: logos,
+    alt: "Selección de logotipos diseñados por Reinaldo",
+    url: "https://www.domestika.org/es/reinaldorios93/portfolio",
+    github: null,
+    tags: ["Illustrator", "Photoshop", "Diseño gráfico"],
   },
 ];
 ---
 
 {
-  PROJECTS.map(
-    ({ title, description, tags, image, url, width, height }, index) => (
-      <article
-        class={`w-full mx-auto py-10 pb-16 flex flex-col lg:flex-row gap-10 lg:gap-10 ${index % 2 !== 0 ? "lg:flex-row-reverse" : ""}`}
-      >
-        <div class="w-full lg:w-1/2 flex justify-center items-center sm:w-2xl ">
-          <Image
-            src={image}
-            alt={title}
-            width={width}
-            height={height}
-            class="w-full h-auto max-w-x1 rounded-lg"
-          />
-        </div>
-        <div class="flex flex-col justify-center items-start w-full lg:w-2/4">
-          <h2 class="text-xl lg:text-5xl font-semibold mb-4 text-pretty">
-            {title}
-          </h2>
-          <a href={url} class="text-sky-600 flex gap-2 items-center break-all">
-            {url}
-            <ShareIcon />
-          </a>
-          <p class="mb-3 text-gray-500 dark:text-gray-400">{description}</p>
-          <ul class="flex flex-wrap gap-2">
-            {tags.map((tag) => (
-              <li class="relative group">
-                {<tag.icon />}
-                <div class="absolute hidden group-hover:block bg-gray-800 text-white text-xs py-1 px-2 rounded-md top-0 left-1/2 transform -translate-x-1/2 -translate-y-full mb-1 whitespace-nowrap">
-                  {tag.name}
-                </div>
-              </li>
-            ))}
-          </ul>
+  PROJECTS.map(({ title, description, tags, image, alt, url, github }, index) => (
+    <article
+      class={`w-full mx-auto py-10 pb-16 flex flex-col lg:flex-row gap-10 ${index % 2 !== 0 ? "lg:flex-row-reverse" : ""}`}
+    >
+      <div class="w-full lg:w-1/2 flex justify-center items-center">
+        <Image
+          src={image}
+          alt={alt}
+          width={960}
+          height={540}
+          class="w-full h-auto max-w-xl rounded-lg"
+        />
+      </div>
+      <div class="flex flex-col justify-center items-start w-full lg:w-1/2">
+        <h3 class="text-xl lg:text-4xl font-semibold mb-4 text-pretty text-white">
+          {title}
+        </h3>
+        <p class="mb-3 text-gray-300 text-pretty">{description}</p>
+        <ul class="flex flex-wrap gap-2" aria-label={`Tecnologías de ${title}`}>
+          {tags.map((tag) => (
+            <li class="rounded-full bg-white/10 px-3 py-1 text-xs text-gray-100">
+              {tag}
+            </li>
+          ))}
+        </ul>
+        <div class="flex gap-3 mt-4 flex-wrap">
           <a
             href={url}
-            class="bg-sky-600 text-white py-2 rounded-lg mt-4 p-5 justify-center items-center hover:text-black"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-sky-600 text-white py-2 px-5 rounded-lg justify-center items-center hover:bg-sky-500"
           >
-            Ver Proyecto
+            Ver proyecto
           </a>
+          {github && (
+            <a
+              href={github}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="border border-white/30 text-white py-2 px-5 rounded-lg justify-center items-center hover:bg-white/10"
+            >
+              Ver código
+            </a>
+          )}
         </div>
-      </article>
-    )
-  )
+      </div>
+    </article>
+  ))
 }
