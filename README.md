@@ -21,4 +21,4 @@ npm run build
 npm run preview
 ```
 
-El sitio se despliega en Netlify desde la rama `main`.
+El sitio se despliega en Vercel desde la rama `main` de GitHub.
